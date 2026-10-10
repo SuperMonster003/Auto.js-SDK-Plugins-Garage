@@ -7,3 +7,7 @@ desktop.ini
 .bak/
 .git/
 .idea/
+
+# Local agent instruction files stay out of the repository.
+AGENTS.md
+CLAUDE.md
