@@ -1,0 +1,12 @@
+{
+  "$name": "日本語",
+  "text_current_lowercase": "現在",
+  "h2_languages": "言語 (Languages)",
+  "h2_changelog": "変更履歴",
+  "text_full_changelog": "すべての変更履歴",
+  "h2_documentation": "多言語ドキュメント",
+  "p_documentation": "`.readme/` と `.changelog/` の言語 JSON とテンプレートを編集し, 文書を再生成してください. 生成 Markdown は直接編集しません. ルート README は簡体字中国語です. 次のコマンドには Python 3.10 以降が必要で追加パッケージは不要です. Windows では `python` の代わりに `py` も使えます. `--check` は言語, キー, 過去の版と日付, 句読点, 生成物を書き込みなしで検証し, CI も同じ検証を行います.",
+  "garage000": "このリポジトリはサードパーティ製 AutoJs6 プラグインの APK とメタデータを保存します.",
+  "garage001": "プラグイン APK, 各プラグインの `index.json`, アイコン, 翻訳リソースを変更した後, 次のコマンドを実行してください:",
+  "garage002": "このコマンドは AutoJs6 プラグインセンターが利用する事前生成インデックス `plugins.generated.json` を更新します."
+}

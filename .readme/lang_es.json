@@ -1,0 +1,12 @@
+{
+  "$name": "Español",
+  "text_current_lowercase": "actual",
+  "h2_languages": "Idiomas",
+  "h2_changelog": "Registro de cambios",
+  "text_full_changelog": "Registro completo",
+  "h2_documentation": "Documentación multilingüe",
+  "p_documentation": "Edite los JSON de idiomas y plantillas de `.readme/` y `.changelog/` y regenere los documentos. No modifique directamente el Markdown generado. El README raíz usa chino simplificado. Estos comandos requieren Python 3.10 o posterior sin paquetes adicionales; Windows permite `py` en lugar de `python`. `--check` valida idiomas, campos, versiones y fechas históricas, puntuación y archivos generados sin escribir. CI ejecuta la misma comprobación.",
+  "garage000": "Este repositorio almacena APK y metadatos de plugins AutoJs6 de terceros.",
+  "garage001": "Ejecute este comando después de cambiar APK, el `index.json` de cada plugin, iconos o recursos traducidos:",
+  "garage002": "El comando actualiza `plugins.generated.json`, un índice precalculado utilizado por el Centro de plugins de AutoJs6."
+}

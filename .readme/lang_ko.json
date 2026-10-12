@@ -1,0 +1,12 @@
+{
+  "$name": "한국어",
+  "text_current_lowercase": "현재",
+  "h2_languages": "언어 (Languages)",
+  "h2_changelog": "변경 기록",
+  "text_full_changelog": "전체 변경 기록",
+  "h2_documentation": "다국어 문서",
+  "p_documentation": "`.readme/`와 `.changelog/`의 언어 JSON 및 템플릿을 수정한 뒤 문서를 다시 생성하세요. 생성된 Markdown을 직접 편집하지 마세요. 루트 README는 중국어 간체입니다. 다음 명령에는 Python 3.10 이상이 필요하며 추가 패키지는 필요하지 않습니다. Windows에서는 `python` 대신 `py`를 쓸 수 있습니다. `--check`는 언어, 필드, 과거 버전과 날짜, 문장 부호, 생성 파일을 쓰기 없이 검증하며 CI도 같은 검사를 수행합니다.",
+  "garage000": "이 저장소는 타사 AutoJs6 플러그인의 APK와 메타데이터를 보관합니다.",
+  "garage001": "플러그인 APK, 각 플러그인의 `index.json`, 아이콘 또는 번역 리소스를 변경한 뒤 다음 명령을 실행하세요:",
+  "garage002": "이 명령은 AutoJs6 플러그인 센터가 사용하는 사전 생성 인덱스 `plugins.generated.json`를 업데이트합니다."
+}

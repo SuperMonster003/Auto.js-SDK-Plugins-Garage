@@ -1,0 +1,12 @@
+{
+  "$name": "繁體中文 (香港)",
+  "text_current_lowercase": "當前",
+  "h2_languages": "語言 (Languages)",
+  "h2_changelog": "更新日誌",
+  "text_full_changelog": "完整更新日誌",
+  "h2_documentation": "多語言文件",
+  "p_documentation": "請編輯 `.readme/` 與 `.changelog/` 中的語言 JSON 和模板後重新生成文件, 不要直接修改生成的 Markdown. 根 README 使用簡體中文. 下列命令需要 Python 3.10 或更新版本, 無需額外 Python 套件; Windows 可用 `py` 取代 `python`. `--check` 只讀驗證語言集合, 欄位, 歷史版本與日期, 標點和生成結果, CI 同樣執行此檢查.",
+  "garage000": "本倉庫存放第三方 AutoJs6 插件 APK 與元數據.",
+  "garage001": "修改插件 APK, 各插件的 `index.json`, 圖標或本地化資源後, 運行以下命令:",
+  "garage002": "此命令更新 `plugins.generated.json`, 這是供 AutoJs6 插件中心使用的預生成索引."
+}

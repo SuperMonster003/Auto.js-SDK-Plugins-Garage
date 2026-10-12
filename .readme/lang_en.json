@@ -1,0 +1,12 @@
+{
+  "$name": "English",
+  "text_current_lowercase": "current",
+  "h2_languages": "Languages",
+  "h2_changelog": "Changelog",
+  "text_full_changelog": "Full changelog",
+  "h2_documentation": "Multilingual documentation",
+  "p_documentation": "Edit the language JSON and templates in `.readme/` and `.changelog/`, then regenerate the documents. Do not edit generated Markdown directly. The root README uses Simplified Chinese. These commands require Python 3.10 or newer without extra Python packages; Windows can use `py` instead of `python`. `--check` validates languages, fields, historical versions and dates, punctuation, and generated files without writing. CI runs the same check.",
+  "garage000": "This repository stores third-party AutoJs6 plugin APKs and metadata.",
+  "garage001": "Run the following command after changing plugin APKs, per-plugin `index.json`, icons, or localized resources:",
+  "garage002": "The command updates `plugins.generated.json`, a prebuilt index consumed by AutoJs6 Plugin Center."
+}
