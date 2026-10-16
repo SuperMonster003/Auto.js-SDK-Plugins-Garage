@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_description">AutoJs6 third-party plugin sample (Kotlin): hashes files, makes thumbnails and splits text files for scripts and MCP</string>
+</resources>

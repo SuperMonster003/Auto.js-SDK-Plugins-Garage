@@ -1,0 +1,18 @@
+{
+  "1": {
+    "versionName": "1.0.0",
+    "versionDate": "2026-10-16"
+  },
+  "0": {
+    "name": "Tool Sample (Kotlin)",
+    "author": "SuperMonster003",
+    "instruction": "plugins.tools.call(\"ktsample_hash\", {file: \"a.txt\"}) / plugins.tools.list()",
+    "engine": "toolsample",
+    "variant": "kotlin",
+    "engineId": "toolsample-kotlin",
+    "supportedAbis": [
+      "noarch"
+    ],
+    "capabilities": {}
+  }
+}

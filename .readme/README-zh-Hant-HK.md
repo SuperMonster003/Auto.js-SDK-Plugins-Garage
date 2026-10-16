@@ -27,6 +27,12 @@ python tools/generate_plugin_index.py
 
 ## 更新日誌
 
+### 2026-10-16
+
+###### 2026/10/16
+
+* `新增` Tool Sample (Kotlin) 與 Tool Sample (Java) 兩個第三方示例插件, 為 AutoJs6 的腳本及 MCP 提供檔案摘要, 縮圖與文本分割工具, 示範第三方工具插件在插件中心的授權流程
+
 ### 2026-10-12
 
 ###### 2026/10/12

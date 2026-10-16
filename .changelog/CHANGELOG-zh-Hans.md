@@ -13,6 +13,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ar.md)
 
+# 2026-10-16
+
+###### 2026/10/16
+
+* `新增` Tool Sample (Kotlin) 与 Tool Sample (Java) 两个第三方示例插件, 为 AutoJs6 的脚本和 MCP 提供文件摘要, 缩略图与文本切分工具, 演示第三方工具插件在插件中心的授权流程
+
 # 2026-10-12
 
 ###### 2026/10/12

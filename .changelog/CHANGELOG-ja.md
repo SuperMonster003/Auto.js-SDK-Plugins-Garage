@@ -13,6 +13,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ar.md)
 
+# 2026-10-16
+
+###### 2026/10/16
+
+* `機能` Tool Sample (Kotlin) と Tool Sample (Java) の 2 つのサードパーティ製サンプルプラグイン. AutoJs6 のスクリプトと MCP にファイルのハッシュ, サムネイル, テキスト分割のツールを追加し, サードパーティ製ツールプラグインをプラグインセンターで承認する流れを示します
+
 # 2026-10-12
 
 ###### 2026/10/12

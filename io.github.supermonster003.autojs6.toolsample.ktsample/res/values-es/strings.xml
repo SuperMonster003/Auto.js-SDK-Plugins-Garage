@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_description">Ejemplo de plugin de terceros para AutoJs6 (Kotlin): hash de archivos, miniaturas y división de texto para scripts y MCP</string>
+</resources>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_description">Пример стороннего плагина AutoJs6 (Java): хеши файлов, миниатюры и разбиение текста для скриптов и MCP</string>
+</resources>

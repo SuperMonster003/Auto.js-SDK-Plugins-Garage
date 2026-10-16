@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_description">AutoJs6 サードパーティプラグインのサンプル (Java): スクリプトと MCP 向けにファイルのハッシュ, サムネイル, テキスト分割を提供</string>
+</resources>

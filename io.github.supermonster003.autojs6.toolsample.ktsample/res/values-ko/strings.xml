@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_description">AutoJs6 서드파티 플러그인 예제 (Kotlin): 스크립트와 MCP용 파일 해시, 썸네일, 텍스트 분할 도구</string>
+</resources>

@@ -13,6 +13,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ar.md)
 
+# 2026-10-16
+
+###### 2026/10/16
+
+* `Feature` Tool Sample (Kotlin) and Tool Sample (Java), two third-party sample plugins that add file digest, thumbnail and text split tools to AutoJs6 scripts and MCP and show how a third-party tool plugin is authorized in the Plugin Center
+
 # 2026-10-12
 
 ###### 2026/10/12

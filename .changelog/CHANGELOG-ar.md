@@ -13,6 +13,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ru.md)
 - العربية [ar] # الحالية
 
+# 2026-10-16
+
+###### 2026/10/16
+
+* `ميزة` Tool Sample (Kotlin) و Tool Sample (Java), إضافتان تجريبيتان من طرف ثالث تضيفان أدوات بصمات الملفات والصور المصغرة وتقسيم النصوص إلى سكربتات AutoJs6 و MCP, وتوضحان كيفية تفويض إضافة أدوات من طرف ثالث في مركز الإضافات
+
 # 2026-10-12
 
 ###### 2026/10/12

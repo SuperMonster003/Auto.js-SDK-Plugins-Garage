@@ -18,6 +18,15 @@
     "adjustment": "调整"
   },
   "$data": {
+    "2026-10-16": {
+      "released_date": "2026/10/16",
+      "entries": [
+        {
+          "category": "feature",
+          "text": "Tool Sample (Kotlin) 与 Tool Sample (Java) 两个第三方示例插件, 为 AutoJs6 的脚本和 MCP 提供文件摘要, 缩略图与文本切分工具, 演示第三方工具插件在插件中心的授权流程"
+        }
+      ]
+    },
     "2026-10-12": {
       "released_date": "2026/10/12",
       "entries": [

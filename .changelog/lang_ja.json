@@ -18,6 +18,15 @@
     "adjustment": "調整"
   },
   "$data": {
+    "2026-10-16": {
+      "released_date": "2026/10/16",
+      "entries": [
+        {
+          "category": "feature",
+          "text": "Tool Sample (Kotlin) と Tool Sample (Java) の 2 つのサードパーティ製サンプルプラグイン. AutoJs6 のスクリプトと MCP にファイルのハッシュ, サムネイル, テキスト分割のツールを追加し, サードパーティ製ツールプラグインをプラグインセンターで承認する流れを示します"
+        }
+      ]
+    },
     "2026-10-12": {
       "released_date": "2026/10/12",
       "entries": [

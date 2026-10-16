@@ -27,6 +27,12 @@ El comando actualiza `plugins.generated.json`, un índice precalculado utilizado
 
 ## Registro de cambios
 
+### 2026-10-16
+
+###### 2026/10/16
+
+* `Función` Tool Sample (Kotlin) y Tool Sample (Java), dos plugins de ejemplo de terceros que añaden herramientas de resumen de archivos, miniaturas y división de texto a los scripts de AutoJs6 y a MCP, y muestran cómo se autoriza un plugin de herramientas de terceros en el Centro de plugins
+
 ### 2026-10-12
 
 ###### 2026/10/12

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plugin_description">AutoJs6 第三方插件示例 (Kotlin): 為腳本及 MCP 提供檔案摘要, 縮圖與文本分割工具</string>
+</resources>

@@ -18,6 +18,15 @@
     "adjustment": "Ajuste"
   },
   "$data": {
+    "2026-10-16": {
+      "released_date": "2026/10/16",
+      "entries": [
+        {
+          "category": "feature",
+          "text": "Tool Sample (Kotlin) y Tool Sample (Java), dos plugins de ejemplo de terceros que añaden herramientas de resumen de archivos, miniaturas y división de texto a los scripts de AutoJs6 y a MCP, y muestran cómo se autoriza un plugin de herramientas de terceros en el Centro de plugins"
+        }
+      ]
+    },
     "2026-10-12": {
       "released_date": "2026/10/12",
       "entries": [

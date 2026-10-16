@@ -18,6 +18,15 @@
     "adjustment": "Adjustment"
   },
   "$data": {
+    "2026-10-16": {
+      "released_date": "2026/10/16",
+      "entries": [
+        {
+          "category": "feature",
+          "text": "Tool Sample (Kotlin) and Tool Sample (Java), two third-party sample plugins that add file digest, thumbnail and text split tools to AutoJs6 scripts and MCP and show how a third-party tool plugin is authorized in the Plugin Center"
+        }
+      ]
+    },
     "2026-10-12": {
       "released_date": "2026/10/12",
       "entries": [

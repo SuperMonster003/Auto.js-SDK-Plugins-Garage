@@ -13,6 +13,12 @@
 - [Русский [ru]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ru.md)
 - [العربية [ar]](https://github.com/SuperMonster003/Auto.js-SDK-Plugins-Garage/blob/main/.changelog/CHANGELOG-ar.md)
 
+# 2026-10-16
+
+###### 2026/10/16
+
+* `기능` Tool Sample (Kotlin)과 Tool Sample (Java) 두 개의 서드파티 예제 플러그인. AutoJs6 스크립트와 MCP에 파일 해시, 썸네일, 텍스트 분할 도구를 추가하고, 서드파티 도구 플러그인을 플러그인 센터에서 승인하는 과정을 보여 줍니다
+
 # 2026-10-12
 
 ###### 2026/10/12
